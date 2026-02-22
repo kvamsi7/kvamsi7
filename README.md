@@ -1,6 +1,6 @@
 # Hi there! 👋  
 
-I'm **Katam Vamsi Krishna**, a passionate **Machine Learning Engineer** specializing in **Machine Learning (ML)**, **Natural Language Processing (NLP)**, and **Generative AI**. I thrive on building AI-driven solutions that solve real-world problems through automation, optimization, and predictive modeling.
+I'm **Katam Vamsi Krishna**, a passionate **Software Development Engineer** specializing in **Machine Learning (ML)**, **Natural Language Processing (NLP)**, and **Generative AI**. I thrive on building AI-driven solutions that solve real-world problems through automation, optimization, and predictive modeling.
 
 ---
 
