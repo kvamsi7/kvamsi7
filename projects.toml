@@ -1,0 +1,99 @@
+# Add a project: copy a [[project]] block, change the text, and push.
+# "featured" projects get a picture card. The rest go in the "More projects" list.
+# art: features, books, layers, pages, boundary, routes, or tokens (the default)
+
+[[project]]
+title = "Steering unsafe prompts in LLMs"
+url = "https://github.com/kvamsi7/vads-prevalent-safety-llm"
+summary = "Finds what fires inside Gemma 2 on unsafe prompts, and tests steering it towards safer answers."
+stack = ["PyTorch", "SAELens", "TransformerLens"]
+art = "features"
+featured = true
+
+[[project]]
+title = "Book recommender"
+url = "https://github.com/kvamsi7/recommendation-system/tree/main/book-recommender"
+summary = "Describe what you feel like reading and get books with a similar theme and mood."
+stack = ["LangChain", "Chroma", "Transformers", "Gradio"]
+art = "books"
+featured = true
+
+[[project]]
+title = "Kidney tumour classifier"
+url = "https://github.com/kvamsi7/kidney-disease-classification-dl-project"
+summary = "Classifies kidney scans with a VGG16 network, from tracked experiments to a Docker deploy on AWS."
+stack = ["TensorFlow", "MLflow", "DVC", "AWS"]
+art = "layers"
+featured = true
+
+[[project]]
+title = "Chat with your PDFs"
+url = "https://github.com/kvamsi7/gen-ai-apps/tree/main/chat-with-pdf"
+summary = "Upload PDFs, ask questions, and get answers drawn from the pages and the conversation so far."
+stack = ["LangChain", "Groq", "Streamlit"]
+art = "pages"
+featured = true
+
+[[project]]
+title = "Credit risk predictor"
+url = "https://github.com/kvamsi7/ML-portfolio/tree/main/Acess%20Credit%20risk%20-%20AWS%20deployment"
+summary = "Predicts whether a loan applicant is a credit risk, served as a Flask app on AWS."
+stack = ["scikit-learn", "Flask", "AWS"]
+art = "boundary"
+featured = true
+
+[[project]]
+title = "Support ticket router"
+url = "https://github.com/kvamsi7/ML-portfolio/tree/main/Document%20classification"
+summary = "Reads a ticket and sorts it into the right category with a Naive Bayes text classifier."
+stack = ["scikit-learn", "NLP"]
+art = "routes"
+featured = true
+
+[[project]]
+title = "Chain-of-thought experiments"
+url = "https://github.com/kvamsi7/llm_cot_research"
+summary = "Zero-shot, few-shot and majority-vote prompting on GSM8K maths problems."
+group = "Language models"
+
+[[project]]
+title = "Fine-tuning Llama 3 8B"
+url = "https://github.com/kvamsi7/llm-fine-tuning"
+summary = "LoRA fine-tuning on the Alpaca dataset with a 4-bit model."
+group = "Language models"
+
+[[project]]
+title = "Q&A over research papers"
+url = "https://github.com/kvamsi7/gen-ai-apps/tree/main/RAG-Document-Q%26A"
+summary = "Retrieval with FAISS and answers from a Groq-hosted model."
+group = "Language models"
+
+[[project]]
+title = "IMDB review sentiment"
+url = "https://github.com/kvamsi7/ML-portfolio/tree/main/IMDB-reviews-Sentiment-Analysis-LSTM"
+summary = "An LSTM that labels film reviews positive or negative."
+group = "Deep learning"
+
+[[project]]
+title = "Plant disease detection"
+url = "https://github.com/kvamsi7/ML-portfolio/tree/main/plant-disease-prediction-cnn-deep-leanring-project"
+summary = "A CNN that spots disease from leaf photos."
+group = "Deep learning"
+
+[[project]]
+title = "Fashion MNIST, end to end"
+url = "https://github.com/kvamsi7/ML-portfolio/tree/main/fashion-mnist-end-to-end-project"
+summary = "A clothing classifier packaged as an app with Docker."
+group = "Deep learning"
+
+[[project]]
+title = "Breast cancer prediction"
+url = "https://github.com/kvamsi7/ML-portfolio/tree/main/pytorch-neural-network-breast-cancer-prediction"
+summary = "A feedforward network built in PyTorch."
+group = "Deep learning"
+
+[[project]]
+title = "2048 in Python"
+url = "https://github.com/kvamsi7/fun_projects/tree/main/Project%202048"
+summary = "The sliding tile game, written from scratch."
+group = "For fun"
